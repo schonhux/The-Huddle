@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Abstract sports field">
+  <rect width="1600" height="900" fill="#050712"/>
+  <path d="M0 690C260 610 430 670 640 600c230-76 405-190 710-170 99 7 183 27 250 57v413H0Z" fill="#0b55ff" opacity=".58"/>
+  <path d="M0 780c267-95 530-77 790-146 307-81 568-42 810 86v180H0Z" fill="#e40446" opacity=".58"/>
+  <g stroke="#fff" stroke-opacity=".18" fill="none">
+    <path d="M60 740h1480"/>
+    <path d="M800 495v245"/>
+    <circle cx="800" cy="620" r="118"/>
+    <rect x="140" y="538" width="1320" height="285" rx="18"/>
+  </g>
+</svg>

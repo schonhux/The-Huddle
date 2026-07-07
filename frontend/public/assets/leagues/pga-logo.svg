@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="PGA badge">
+  <rect width="240" height="160" rx="24" fill="#071427"/>
+  <path d="M0 122c45-20 80-22 124-12 42 9 70 1 116-26v76H0Z" fill="#0b6b4f"/>
+  <circle cx="184" cy="50" r="18" fill="#fff"/>
+  <path d="M181 53c-18 13-36 30-54 52" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <text x="30" y="74" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800">PGA</text>
+  <text x="32" y="100" fill="#9fdcc7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">TOUR</text>
+</svg>

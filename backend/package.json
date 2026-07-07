@@ -1,0 +1,25 @@
+{
+  "name": "the-huddle-backend",
+  "version": "1.0.0",
+  "description": "Express API foundation for The Huddle final project.",
+  "license": "ISC",
+  "author": "AH_6 - Final Project Backend",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed:sports": "node scripts/seedSportsData.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
